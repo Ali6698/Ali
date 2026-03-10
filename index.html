@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ali Taha - Full Stack Developer Portfolio" />
+    <title>Ali Taha | Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <!-- Electron lines background -->
+    <div class="mesh-layer" aria-hidden="true">
+      <canvas id="electronCanvas"></canvas>
+      <div class="mesh-gradient"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-blur fixed-top border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Ali Taha</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+            <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+            <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-2">
+              <button
+                id="themeToggle"
+                class="btn btn-outline-accent btn-sm d-inline-flex align-items-center gap-2"
+                type="button"
+                aria-label="Toggle dark mode"
+              >
+                <i id="themeToggleIcon" class="bi bi-moon-stars"></i>
+                <span class="d-none d-md-inline" id="themeToggleText">Dark</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home -->
+    <header id="home" class="section hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6 order-2 order-lg-1">
+            <div class="badge badge-accent mb-3">
+              <i class="bi bi-lightning-charge-fill me-2"></i>
+              Full Stack Developer
+            </div>
+            <h1 class="display-5 fw-bold mb-3">
+              Hi, I'm <span class="text-accent">Ali Taha</span>.
+            </h1>
+            <p class="lead text-muted mb-4">
+              I build real projects and work on improving my skills as a Full Stack Web Developer.
+            </p>
+
+            <div class="d-grid gap-2 d-sm-flex">
+              <a class="btn btn-accent btn-lg" href="#projects">
+                <i class="bi bi-rocket-takeoff me-2"></i>
+                View Projects
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#contact">
+                <i class="bi bi-chat-dots me-2"></i>
+                Contact Me
+              </a>
+            </div>
+
+            <div class="mt-4">
+              <div class="row g-3">
+                <div class="col-12 col-md-4">
+                  <div class="mini-card">
+                    <div class="mini-icon"><i class="bi bi-code-slash"></i></div>
+                    <div>
+                      <div class="fw-semibold">PHP / Laravel</div>
+                      <div class="small text-muted">Backend development</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="mini-card">
+                    <div class="mini-icon"><i class="bi bi-window-stack"></i></div>
+                    <div>
+                      <div class="fw-semibold">Modern UI</div>
+                      <div class="small text-muted">Bootstrap layouts</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="mini-card">
+                    <div class="mini-icon"><i class="bi bi-database-check"></i></div>
+                    <div>
+                      <div class="fw-semibold">MySQL</div>
+                      <div class="small text-muted">Data & CRUD</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 order-1 order-lg-2">
+            <div class="hero-visual card-surface p-3 p-md-4">
+              <div class="hero-image ">
+                
+                <img class="w-100" src="img/my_img2.jpeg" alt="">
+              </div>
+              <div class="hero-caption mt-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span class="small fw-semibold">Available for freelance & internships</span>
+                </div>
+                <div class="small text-muted">Building responsive, real-world web apps.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="row align-items-center g-4 justify-content-between">
+          <div class="col-md-5 col-lg-4 order-md-1">
+            <div class="card-surface p-3 p-md-4 h-100">
+              <div class="about-image">
+                <img class="w-100 rounded-4" src="img/img4.jpeg" alt="Ali Taha portrait" />
+                <div class="mt-3 small text-muted">
+                  Computer Science • Web Development • Laravel
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-7 col-lg-7 order-md-2">
+            <div class="section-title mb-3 text-md-start">
+              <div class="kicker">About</div>
+              <h2 class="h1 fw-bold mb-2">Building clean, modern web experiences</h2>
+              <p class="text-muted mb-0">
+                Hi, I'm Ali Taha, a Computer Science student passionate about web development. I focus on building real projects
+                to strengthen my skills as a Full Stack Developer and to gain hands-on experience in creating modern and responsive
+                web applications.
+              </p>
+            </div>
+
+            <div class="row g-3 mt-2">
+              <div class="col-md-6">
+                <div class="card-surface p-3 h-100 hover-lift">
+                  <div class="d-flex gap-3">
+                    <div class="icon-pill"><i class="bi bi-check2-circle"></i></div>
+                    <div>
+                      <div class="fw-semibold">Real Projects</div>
+                      <div class="small text-muted">Hands-on, portfolio-ready work.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card-surface p-3 h-100 hover-lift">
+                  <div class="d-flex gap-3">
+                    <div class="icon-pill"><i class="bi bi-phone"></i></div>
+                    <div>
+                      <div class="fw-semibold">Responsive UI</div>
+                      <div class="small text-muted">Mobile-first, modern layouts.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card-surface p-3 h-100 hover-lift">
+                  <div class="d-flex gap-3">
+                    <div class="icon-pill"><i class="bi bi-shield-lock"></i></div>
+                    <div>
+                      <div class="fw-semibold">Secure Patterns</div>
+                      <div class="small text-muted">Auth, validation, clean structure.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="card-surface p-3 h-100 hover-lift">
+                  <div class="d-flex gap-3">
+                    <div class="icon-pill"><i class="bi bi-git"></i></div>
+                    <div>
+                      <div class="fw-semibold">Version Control</div>
+                      <div class="small text-muted">Git & GitHub workflows.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Education</div>
+          <h2 class="h1 fw-bold mb-2">Learning, building, improving</h2>
+          <p class="text-muted mx-auto" style="max-width: 920px">
+            Hi, I'm Ali Taha, a Computer Science student at Zagazig University and an aspiring Full Stack Developer. I enjoy building real
+            projects to improve my web development skills and gain hands-on experience in creating modern and responsive websites.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-sq"><i class="bi bi-mortarboard"></i></div>
+                <div>
+                  <div class="fw-bold">B.Sc. Computer Science</div>
+                  <div class="small text-muted">Zagazig University</div>
+                </div>
+              </div>
+              <p class="text-muted mb-0">
+                Focus on programming fundamentals, data structures, and software development practices.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-sq"><i class="bi bi-laptop"></i></div>
+                <div>
+                  <div class="fw-bold">Web Development Track</div>
+                  <div class="small text-muted">Frontend + Backend</div>
+                </div>
+              </div>
+              <p class="text-muted mb-0">
+                Building responsive pages with Bootstrap and developing real apps with PHP Laravel.
+              </p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="d-flex align-items-center gap-3 mb-3">
+                <div class="icon-sq"><i class="bi bi-award"></i></div>
+                <div>
+                  <div class="fw-bold">Project-Based Learning</div>
+                  <div class="small text-muted">Practice & Portfolio</div>
+                </div>
+              </div>
+              <p class="text-muted mb-0">
+                Turning ideas into working systems to strengthen skills and build a professional portfolio.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Experience</div>
+          <h2 class="h1 fw-bold mb-2">Hands-on building experience</h2>
+          <p class="text-muted mx-auto" style="max-width: 920px">
+            Experience: Working on multiple web development projects using HTML, CSS, JavaScript, and Laravel to build modern and responsive websites.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="text-center">
+                <div class="icon-round mx-auto mb-3"><i class="bi bi-layout-text-window-reverse"></i></div>
+                <h3 class="h5 fw-bold">Responsive Frontend</h3>
+                <p class="text-muted mb-0">Bootstrap grid layouts with clean typography, spacing, and reusable components.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="text-center">
+                <div class="icon-round mx-auto mb-3"><i class="bi bi-braces-asterisk"></i></div>
+                <h3 class="h5 fw-bold">JavaScript Features</h3>
+                <p class="text-muted mb-0">Smooth interactions, UI state handling, and user-friendly UX enhancements.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="text-center">
+                <div class="icon-round mx-auto mb-3"><i class="bi bi-hdd-network"></i></div>
+                <h3 class="h5 fw-bold">Laravel Backend</h3>
+                <p class="text-muted mb-0">Authentication, CRUD, validation, and database-driven apps with MySQL.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Skills</div>
+          <h2 class="h1 fw-bold mb-2">Tools I use</h2>
+          <p class="text-muted mx-auto" style="max-width: 900px">
+            Practical skills for building modern, responsive, and reliable web applications.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-filetype-html"></i></div>
+              <div class="fw-semibold">HTML</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-filetype-css"></i></div>
+              <div class="fw-semibold">CSS</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-filetype-js"></i></div>
+              <div class="fw-semibold">JavaScript</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-filetype-php"></i></div>
+              <div class="fw-semibold">PHP</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-layers"></i></div>
+              <div class="fw-semibold">Laravel</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-database"></i></div>
+              <div class="fw-semibold">MySQL</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-git"></i></div>
+              <div class="fw-semibold">Git</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="skill-card card-surface p-4 text-center hover-lift h-100">
+              <div class="skill-icon"><i class="bi bi-github"></i></div>
+              <div class="fw-semibold">GitHub</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Projects</div>
+          <h2 class="h1 fw-bold mb-2">What I build</h2>
+          <p class="text-muted mx-auto" style="max-width: 900px">
+            Project concepts I can implement with clean UI and scalable backend structure.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift project-card">
+              <div class="d-flex align-items-start justify-content-between gap-3">
+                <div class="icon-sq"><i class="bi bi-person-lock"></i></div>
+                <span class="chip">Security</span>
+              </div>
+              <h3 class="h5 fw-bold mt-3">User Auth System</h3>
+              <p class="text-muted mb-0">Register/login, password hashing, validation, and secure sessions.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift project-card">
+              <div class="d-flex align-items-start justify-content-between gap-3">
+                <div class="icon-sq"><i class="bi bi-cart3"></i></div>
+                <span class="chip">E-commerce</span>
+              </div>
+              <h3 class="h5 fw-bold mt-3">Shopping Cart</h3>
+              <p class="text-muted mb-0">Add/remove items, totals, discounts, and checkout-ready structure.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift project-card">
+              <div class="d-flex align-items-start justify-content-between gap-3">
+                <div class="icon-sq"><i class="bi bi-funnel"></i></div>
+                <span class="chip">UX</span>
+              </div>
+              <h3 class="h5 fw-bold mt-3">Search & Filter</h3>
+              <p class="text-muted mb-0">Fast search, category filtering, and clean results experience.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift project-card">
+              <div class="d-flex align-items-start justify-content-between gap-3">
+                <div class="icon-sq"><i class="bi bi-stars"></i></div>
+                <span class="chip">Social proof</span>
+              </div>
+              <h3 class="h5 fw-bold mt-3">Reviews & Ratings</h3>
+              <p class="text-muted mb-0">Star ratings, reviews, moderation flow, and database-ready design.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift project-card">
+              <div class="d-flex align-items-start justify-content-between gap-3">
+                <div class="icon-sq"><i class="bi bi-speedometer2"></i></div>
+                <span class="chip">Admin</span>
+              </div>
+              <h3 class="h5 fw-bold mt-3">Admin Dashboard</h3>
+              <p class="text-muted mb-0">Analytics-style UI, tables, forms, and role-based access patterns.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Services</div>
+          <h2 class="h1 fw-bold mb-2">How I can help</h2>
+          <p class="text-muted mx-auto" style="max-width: 900px">
+            Practical services focused on delivering clean UI, reliable backend, and smooth user experiences.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="icon-round mb-3"><i class="bi bi-palette2"></i></div>
+              <h3 class="h5 fw-bold">UI Implementation</h3>
+              <p class="text-muted mb-0">Professional layouts with Bootstrap grid, spacing, and modern components.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="icon-round mb-3"><i class="bi bi-gear-wide-connected"></i></div>
+              <h3 class="h5 fw-bold">Laravel Development</h3>
+              <p class="text-muted mb-0">CRUD, authentication, clean routes/controllers, and MySQL integration.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card-surface p-4 h-100 hover-lift">
+              <div class="icon-round mb-3"><i class="bi bi-graph-up"></i></div>
+              <h3 class="h5 fw-bold">Performance & UX</h3>
+              <p class="text-muted mb-0">Fast, responsive interfaces with smooth interactions and polish.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback -->
+    <section id="feedback" class="section">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Feedback</div>
+          <h2 class="h1 fw-bold mb-2">What people say</h2>
+          <p class="text-muted mx-auto" style="max-width: 900px">
+            Testimonials styled as modern cards with hover and shadow effects.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <figure class="card-surface p-4 h-100 hover-lift testimonial" dir="rtl" lang="ar">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <blockquote class="mb-3">"الخدمة ممتازة جدًا وسريعة، سعيد بالشراء هنا!"</blockquote>
+              <figcaption class="small text-muted mb-0">منى حسين</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <figure class="card-surface p-4 h-100 hover-lift testimonial" dir="rtl" lang="ar">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <blockquote class="mb-3">"المنتجات ذات جودة عالية، بالتأكيد سأعود مرة أخرى."</blockquote>
+              <figcaption class="small text-muted mb-0">عمر سمير</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <figure class="card-surface p-4 h-100 hover-lift testimonial" dir="rtl" lang="ar">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <blockquote class="mb-3">"تجربة سلسة وسهلة، الموقع سهل الاستخدام."</blockquote>
+              <figcaption class="small text-muted mb-0">ليلى محمود</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <figure class="card-surface p-4 h-100 hover-lift testimonial" dir="rtl" lang="ar">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <blockquote class="mb-3">"دعم العملاء كان متعاون جدًا وأجاب على كل استفساراتي."</blockquote>
+              <figcaption class="small text-muted mb-0">محمد عبد الرحمن</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <figure class="card-surface p-4 h-100 hover-lift testimonial" dir="rtl" lang="ar">
+              <div class="quote-icon"><i class="bi bi-quote"></i></div>
+              <blockquote class="mb-3">"أنصح الجميع بالشراء من هنا، تجربة رائعة!"</blockquote>
+              <figcaption class="small text-muted mb-0">&nbsp;</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-title text-center mb-4">
+          <div class="kicker">Contact</div>
+          <h2 class="h1 fw-bold mb-2">Let’s connect</h2>
+          <p class="text-muted mx-auto" style="max-width: 900px">
+            Reach out any time. I’m happy to discuss projects and opportunities.
+          </p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card-surface p-4 p-md-5 hover-lift">
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <div class="contact-item">
+                    <div class="contact-ic"><i class="bi bi-telephone"></i></div>
+                    <div>
+                      <div class="fw-semibold">Phone</div>
+                      <div class="text-muted">01067241897</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="contact-item">
+                    <div class="contact-ic"><i class="bi bi-envelope"></i></div>
+                    <div>
+                      <div class="fw-semibold">Email</div>
+                      <a class="text-muted text-decoration-none" href="mailto:ali_taha@gmail.com">ali_taha@gmail.com</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="contact-item">
+                    <div class="contact-ic"><i class="bi bi-linkedin"></i></div>
+                    <div>
+                      <div class="fw-semibold">LinkedIn</div>
+                      <a class="text-muted text-decoration-none" href="https://linkedin.com/in/ali-taha" target="_blank" rel="noreferrer">
+                        linkedin.com/in/ali-taha
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="my-4 soft-hr" />
+
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div class="small text-muted">
+                  Prefer email? I respond quickly and clearly with next steps.
+                </div>
+                <div class="d-flex gap-2">
+                  <a class="btn btn-accent btn-sm" href="#home"><i class="bi bi-arrow-up me-2"></i>Back to top</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer border-top">
+      <div class="container py-4">
+        <div class="row align-items-center g-3">
+          <div class="col-md-6">
+            <div class="d-flex align-items-center gap-2">
+              <span class="brand-dot" aria-hidden="true"></span>
+              <span class="fw-semibold">Ali Taha</span>
+            </div>
+            <div class="small text-muted">Full Stack PHP Laravel Developer</div>
+          </div>
+          <div class="col-md-6">
+            <div class="d-flex justify-content-md-end align-items-center gap-3">
+             
+              <a class="social" href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+             
+              <a class="social" href="mailto:zdvh5u5@gmail.com" aria-label="Email">
+  <i class="bi bi-envelope"></i>
+</a>
+
+<a class="social" href="https://wa.me/201067241897" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<a class="social" href="https://www.facebook.com/share/18V7QNV2Xi/" target="_blank" rel="noreferrer" aria-label="Facebook">
+  <i class="bi bi-facebook"></i>
+</a>
+
+<a class="social" href="https://www.linkedin.com/in/ali-taha-20eg" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+  <i class="bi bi-linkedin"></i>
+</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-3 mt-3 small text-muted d-flex justify-content-between flex-wrap gap-2">
+          <span>© <span id="year"></span> Ali Taha. All rights reserved.</span>
+          <span class="d-none d-sm-inline">Gold & Black theme • Smooth scrolling • Responsive</span>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
